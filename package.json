@@ -1,0 +1,21 @@
+{
+  "name": "timbreqr",
+  "version": "1.0.0",
+  "description": "Proyecto Timbre QR con Node.js y MySQL",
+  "main": "timbre.js",
+  "type": "module",
+  "scripts": {
+    "start": "node timbre.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "firebase": "^12.7.0",
+    "mysql2": "^3.16.0",
+    "socket.io": "^4.8.3"
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^8.52.0",
+    "@typescript-eslint/parser": "^8.52.0",
+    "eslint": "^9.39.2"
+  }
+}

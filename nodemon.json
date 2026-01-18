@@ -1,0 +1,4 @@
+{
+  "watch": ["server.js", "public", "admin-panel"],
+  "ext": "js,html,css"
+}
